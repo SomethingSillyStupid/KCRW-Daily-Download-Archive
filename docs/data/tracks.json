@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-11-27T22:45:04.995Z",
+  "updatedAt": "2026-11-30T22:16:50.303Z",
   "source": "https://www.kcrw.com/shows/todays-top-tune/latest",
   "archiveAudio": true,
   "tracks": [
+    {
+      "id": "c2fee9ab7193",
+      "title": "Ears as an Organ of Touch",
+      "artist": "Sex Week",
+      "summary": "The Brooklyn duo Sex Week is Richard Orofino and Pearl Amanda Dickson. The couple-in-real-life project explores the idea of using your ears as an organ of touch. Real emotional intimacy is the point, and the song's video features footage captured using an inner-ear camera. It's all just a taste of their debut album due February 12, and it's Today's Top Tune.&nbsp;",
+      "publishedAt": "2026-11-30T08:00:00.000Z",
+      "sourceUrl": "https://play.cdnstream1.com/s/kcrw/today-s-top-tune/sex-week-ears-as-an-orga-af3543",
+      "audioUrl": "./tracks/2026-11-30-c2fee9ab7193.mp3",
+      "rssAudioUrl": "https://dts.podtrac.com/redirect.mp3/pds.cdnstream1.com/p/kcrw/today-s-top-tune/sex-week-ears-as-an-orga-af3543/audio.mp3",
+      "audioSourceVersion": "direct-cdn-v1",
+      "trackNumber": 136,
+      "archivedFromUrl": "https://pds.cdnstream1.com/p/kcrw/today-s-top-tune/sex-week-ears-as-an-orga-af3543/audio.mp3?aw_0_1st.playerid=Podcaster&playLive=0",
+      "trimStartSeconds": 0
+    },
     {
       "id": "b16f83169a91",
       "title": "The Emerald Courtyard",
