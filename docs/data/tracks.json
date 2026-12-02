@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-01T22:16:53.052Z",
+  "updatedAt": "2026-12-02T12:30:14.351Z",
   "source": "https://www.kcrw.com/shows/todays-top-tune/latest",
   "archiveAudio": true,
   "tracks": [
+    {
+      "id": "998828e38c0c",
+      "title": "5 Card Stud",
+      "artist": "GracieHorse",
+      "summary": "Former lead singer of the band Fat Creeps, Gracie Jackson teases her sophomore release, Breaking and Entering (due in January) with a couple of stellar tracks. Our favorite so far is &#34;5 Card Stud&#34;, revealing a seasoned iteration of Jackson's superb voice, with assured, crisp production by the great Chris Cohen. RIYL Lucinda Williams, Sniff and the Tears.",
+      "publishedAt": "2026-12-02T08:00:00.000Z",
+      "sourceUrl": "https://play.cdnstream1.com/s/kcrw/today-s-top-tune/graciehorse-5-card-stud",
+      "audioUrl": "./tracks/2026-12-02-998828e38c0c.mp3",
+      "rssAudioUrl": "https://dts.podtrac.com/redirect.mp3/pds.cdnstream1.com/p/kcrw/today-s-top-tune/graciehorse-5-card-stud/audio.mp3",
+      "audioSourceVersion": "direct-cdn-v1",
+      "trackNumber": 138,
+      "archivedFromUrl": "https://pds.cdnstream1.com/p/kcrw/today-s-top-tune/graciehorse-5-card-stud/audio.mp3?aw_0_1st.playerid=Podcaster&playLive=0",
+      "trimStartSeconds": 0
+    },
     {
       "id": "ad5bcb938f27",
       "title": "Balloons",
