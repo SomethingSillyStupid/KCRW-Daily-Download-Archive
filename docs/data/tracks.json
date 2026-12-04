@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-03T16:40:00.827Z",
+  "updatedAt": "2026-12-04T09:11:51.627Z",
   "source": "https://www.kcrw.com/shows/todays-top-tune/latest",
   "archiveAudio": true,
   "tracks": [
+    {
+      "id": "afbbcdf53644",
+      "title": "Lazy Afternoon",
+      "artist": "Gabriels",
+      "summary": "LA-based producers Ari Balouzian and Ryan Hope are the backbone of KCRW favorites Gabriels. They've just put out a new 4-song EP called Blood On My Hands. The EP ushers in a fresh chapter built around new guest singers following the departure of vocalist Jacob Lusk. Our favorite is a fresh take on the jazz standard &ldquo;A Lazy Afternoon,&rdquo; featuring Evita.&nbsp;",
+      "publishedAt": "2026-12-04T08:00:00.000Z",
+      "sourceUrl": "https://play.cdnstream1.com/s/kcrw/today-s-top-tune/gabriels-lazy-afternoon",
+      "audioUrl": "./tracks/2026-12-04-afbbcdf53644.mp3",
+      "rssAudioUrl": "https://dts.podtrac.com/redirect.mp3/pds.cdnstream1.com/p/kcrw/today-s-top-tune/gabriels-lazy-afternoon/audio.mp3",
+      "audioSourceVersion": "direct-cdn-v1",
+      "trackNumber": 140,
+      "archivedFromUrl": "https://pds.cdnstream1.com/p/kcrw/today-s-top-tune/gabriels-lazy-afternoon/audio.mp3?aw_0_1st.playerid=Podcaster&playLive=0",
+      "trimStartSeconds": 0
+    },
     {
       "id": "07e87e036097",
       "title": "Let Me Show U The Stars",
