@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-04T22:02:23.778Z",
+  "updatedAt": "2026-12-07T22:16:46.412Z",
   "source": "https://www.kcrw.com/shows/todays-top-tune/latest",
   "archiveAudio": true,
   "tracks": [
+    {
+      "id": "45cc113b8d30",
+      "title": "Asphyxie",
+      "artist": "Anaïs Rosso",
+      "summary": "Paris-based, self-taught Ana&iuml;s Rosso draws on blues, ballads and contemporary Afro rhythms to create an intimate alternative pop that bridges Paris and Kinshasa. From her debut EP, her song &ldquo;Asphyxie&rdquo; explores a love too intense to be reasonable, part of a larger, compelling meditation on desire, identity and the courage to defy expectations.",
+      "publishedAt": "2026-12-07T08:00:00.000Z",
+      "sourceUrl": "https://play.cdnstream1.com/s/kcrw/today-s-top-tune/anais-rosso-asphyxie",
+      "audioUrl": "./tracks/2026-12-07-45cc113b8d30.mp3",
+      "rssAudioUrl": "https://dts.podtrac.com/redirect.mp3/pds.cdnstream1.com/p/kcrw/today-s-top-tune/anais-rosso-asphyxie/audio.mp3",
+      "audioSourceVersion": "direct-cdn-v1",
+      "trackNumber": 141,
+      "archivedFromUrl": "https://pds.cdnstream1.com/p/kcrw/today-s-top-tune/anais-rosso-asphyxie/audio.mp3?aw_0_1st.playerid=Podcaster&playLive=0",
+      "trimStartSeconds": 0
+    },
     {
       "id": "afbbcdf53644",
       "title": "Lazy Afternoon",
