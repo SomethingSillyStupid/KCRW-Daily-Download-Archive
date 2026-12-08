@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-08T03:34:25.574Z",
+  "updatedAt": "2026-12-08T22:17:03.660Z",
   "source": "https://www.kcrw.com/shows/todays-top-tune/latest",
   "archiveAudio": true,
   "tracks": [
+    {
+      "id": "41626fb931bc",
+      "title": "you made me / skin on linen",
+      "artist": "PISS",
+      "summary": "PISS is taylor zantingh, gavin moya, garreth roberts, tyler paterson. Today's Top Tune breaks format to offer the entire landmark debut album from this Vancouver collective as a single track. Trigger warning. Not for casual listening. Lyrics are included on the page where you can listen & download the album.",
+      "publishedAt": "2026-12-08T08:00:00.000Z",
+      "sourceUrl": "https://play.cdnstream1.com/s/kcrw/today-s-top-tune/piss-you-made-me-skin-on-cd742c",
+      "audioUrl": "./tracks/2026-12-08-41626fb931bc.mp3",
+      "rssAudioUrl": "https://dts.podtrac.com/redirect.mp3/pds.cdnstream1.com/p/kcrw/today-s-top-tune/piss-you-made-me-skin-on-cd742c/audio.mp3",
+      "audioSourceVersion": "direct-cdn-v1",
+      "trackNumber": 142,
+      "archivedFromUrl": "https://pds.cdnstream1.com/p/kcrw/today-s-top-tune/piss-you-made-me-skin-on-cd742c/audio.mp3?aw_0_1st.playerid=Podcaster&playLive=0",
+      "trimStartSeconds": 0
+    },
     {
       "id": "45cc113b8d30",
       "title": "Asphyxie",
