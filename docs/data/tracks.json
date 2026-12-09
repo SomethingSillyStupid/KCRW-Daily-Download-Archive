@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-09T00:46:53.073Z",
+  "updatedAt": "2026-12-09T22:36:14.180Z",
   "source": "https://www.kcrw.com/shows/todays-top-tune/latest",
   "archiveAudio": true,
   "tracks": [
+    {
+      "id": "739f484c7b5d",
+      "title": "Drop of a Dime",
+      "artist": "Jeffrey Silverstein",
+      "summary": "Portland-based Jeffrey Silverstein finds his groove on &ldquo;Drop of a Dime&rdquo; from his third album, Doggone. Strutting drums, sauntering bass and gloriously gnashing pedal steel create a loose, expansive blend of cosmic country and krautrock, with Silverstein&rsquo;s languid croon guiding a stellar ensemble of longtime collaborators.&nbsp;",
+      "publishedAt": "2026-12-09T08:00:00.000Z",
+      "sourceUrl": "https://play.cdnstream1.com/s/kcrw/today-s-top-tune/jeffrey-silverstein-drop-1e9fda",
+      "audioUrl": "./tracks/2026-12-09-739f484c7b5d.mp3",
+      "rssAudioUrl": "https://dts.podtrac.com/redirect.mp3/pds.cdnstream1.com/p/kcrw/today-s-top-tune/jeffrey-silverstein-drop-1e9fda/audio.mp3",
+      "audioSourceVersion": "direct-cdn-v1",
+      "trackNumber": 143,
+      "archivedFromUrl": "https://pds.cdnstream1.com/p/kcrw/today-s-top-tune/jeffrey-silverstein-drop-1e9fda/audio.mp3?aw_0_1st.playerid=Podcaster&playLive=0",
+      "trimStartSeconds": 0
+    },
     {
       "id": "41626fb931bc",
       "title": "you made me / skin on linen",
