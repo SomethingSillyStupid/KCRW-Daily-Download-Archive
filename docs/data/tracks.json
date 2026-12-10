@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-10T05:04:59.949Z",
+  "updatedAt": "2026-12-10T22:16:52.388Z",
   "source": "https://www.kcrw.com/shows/todays-top-tune/latest",
   "archiveAudio": true,
   "tracks": [
+    {
+      "id": "47112f514881",
+      "title": "The Secrets of Number 3",
+      "artist": "omm..",
+      "summary": "South Korean artist omm.. explores the deep cultural significance of food on the new album Bap. More than just rice or a meal, bap represents family, connection and the bonds forged around the kitchen table. Drawing on personal memories, traditional customs and Korean folk beliefs, the music celebrates food as a vessel for shared history and belonging.",
+      "publishedAt": "2026-12-10T08:00:00.000Z",
+      "sourceUrl": "https://play.cdnstream1.com/s/kcrw/today-s-top-tune/omm-the-secrets-of-numbe-18b9d4",
+      "audioUrl": "./tracks/2026-12-10-47112f514881.mp3",
+      "rssAudioUrl": "https://dts.podtrac.com/redirect.mp3/pds.cdnstream1.com/p/kcrw/today-s-top-tune/omm-the-secrets-of-numbe-18b9d4/audio.mp3",
+      "audioSourceVersion": "direct-cdn-v1",
+      "trackNumber": 144,
+      "archivedFromUrl": "https://pds.cdnstream1.com/p/kcrw/today-s-top-tune/omm-the-secrets-of-numbe-18b9d4/audio.mp3?aw_0_1st.playerid=Podcaster&playLive=0",
+      "trimStartSeconds": 0
+    },
     {
       "id": "739f484c7b5d",
       "title": "Drop of a Dime",
