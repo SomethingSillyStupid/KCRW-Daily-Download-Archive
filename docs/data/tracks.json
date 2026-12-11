@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-11T07:10:09.382Z",
+  "updatedAt": "2026-12-11T22:16:54.801Z",
   "source": "https://www.kcrw.com/shows/todays-top-tune/latest",
   "archiveAudio": true,
   "tracks": [
+    {
+      "id": "50bbccf3a84e",
+      "title": "Brev til København",
+      "artist": "Vepsestikk",
+      "summary": "Today's Top Tune comes from Vepsestikk, an all-female quartet from Bergen, Norway, whose name translates to &ldquo;wasp sting.&rdquo; &ldquo;Letter to Copenhagen,&rdquo; from their debut album Hjertestikk (Norwegian for &ldquo;a sharp pain in the heart&rdquo;), explores longing and unrequited love, balancing the band's characteristically restless energy with a tender, vulnerable intimacy.",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "sourceUrl": "https://play.cdnstream1.com/s/kcrw/today-s-top-tune/vepsestikk-brev-til-kobe-32fb1b",
+      "audioUrl": "./tracks/2026-12-11-50bbccf3a84e.mp3",
+      "rssAudioUrl": "https://dts.podtrac.com/redirect.mp3/pds.cdnstream1.com/p/kcrw/today-s-top-tune/vepsestikk-brev-til-kobe-32fb1b/audio.mp3",
+      "audioSourceVersion": "direct-cdn-v1",
+      "trackNumber": 145,
+      "archivedFromUrl": "https://pds.cdnstream1.com/p/kcrw/today-s-top-tune/vepsestikk-brev-til-kobe-32fb1b/audio.mp3?aw_0_1st.playerid=Podcaster&playLive=0",
+      "trimStartSeconds": 0
+    },
     {
       "id": "47112f514881",
       "title": "The Secrets of Number 3",
