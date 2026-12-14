@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-12T07:06:35.667Z",
+  "updatedAt": "2026-12-14T22:16:59.612Z",
   "source": "https://www.kcrw.com/shows/todays-top-tune/latest",
   "archiveAudio": true,
   "tracks": [
+    {
+      "id": "1e1159142eb3",
+      "title": "Everything Myself",
+      "artist": "Al Doyle",
+      "summary": "Loving the synth-heavy, art rock, '80s vibes of this one. The Cars' Panorama anyone? It's the solo debut of London native Al Doyle, best known to us as the guitarist and keyboardist for KCRW favorites Hot Chip and LCD Soundsystem. We'd forgive him if he stayed in a lane similar to either of his day jobs, but thankfully he's taken us to a whole new place.",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "sourceUrl": "https://play.cdnstream1.com/s/kcrw/today-s-top-tune/al-doyle-everything-myse-5c13ce",
+      "audioUrl": "./tracks/2026-12-14-1e1159142eb3.mp3",
+      "rssAudioUrl": "https://dts.podtrac.com/redirect.mp3/pds.cdnstream1.com/p/kcrw/today-s-top-tune/al-doyle-everything-myse-5c13ce/audio.mp3",
+      "audioSourceVersion": "direct-cdn-v1",
+      "trackNumber": 146,
+      "archivedFromUrl": "https://pds.cdnstream1.com/p/kcrw/today-s-top-tune/al-doyle-everything-myse-5c13ce/audio.mp3?aw_0_1st.playerid=Podcaster&playLive=0",
+      "trimStartSeconds": 0
+    },
     {
       "id": "50bbccf3a84e",
       "title": "Brev til København",
