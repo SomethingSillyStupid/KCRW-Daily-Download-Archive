@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-14T22:16:59.612Z",
+  "updatedAt": "2026-12-15T11:30:43.489Z",
   "source": "https://www.kcrw.com/shows/todays-top-tune/latest",
   "archiveAudio": true,
   "tracks": [
+    {
+      "id": "cfef3442fd7c",
+      "title": "Born Again",
+      "artist": "Star Moles",
+      "summary": "Boy, did we sleep on a giant. Released in February, Highway to Hell is the quietly captivating latest from Philadelphia's Star Moles (aka Emily Moales) and it's finally getting a vinyl release, along with a deluge of year-end accolades, just in time for Christmas.&nbsp;",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "sourceUrl": "https://play.cdnstream1.com/s/kcrw/today-s-top-tune/star-moles-born-again",
+      "audioUrl": "./tracks/2026-12-15-cfef3442fd7c.mp3",
+      "rssAudioUrl": "https://dts.podtrac.com/redirect.mp3/pds.cdnstream1.com/p/kcrw/today-s-top-tune/star-moles-born-again/audio.mp3",
+      "audioSourceVersion": "direct-cdn-v1",
+      "trackNumber": 147,
+      "archivedFromUrl": "https://pds.cdnstream1.com/p/kcrw/today-s-top-tune/star-moles-born-again/audio.mp3?aw_0_1st.playerid=Podcaster&playLive=0",
+      "trimStartSeconds": 0
+    },
     {
       "id": "1e1159142eb3",
       "title": "Everything Myself",
