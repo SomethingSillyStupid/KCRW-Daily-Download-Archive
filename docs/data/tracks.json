@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-16T07:00:08.489Z",
+  "updatedAt": "2026-12-16T22:14:39.907Z",
   "source": "https://www.kcrw.com/shows/todays-top-tune/latest",
   "archiveAudio": true,
   "tracks": [
+    {
+      "id": "ebe1c6459f5e",
+      "title": "You've Got the Magic",
+      "artist": "Bobbyy",
+      "summary": "LA-based, Seattle-born drummer and producer Bobbyy turns sampler sketches into an expansive 20-track collision of jazz, hip-hop, electronic music and experimental beats on his sophomore album, TACKYY. The project is full of cool surprises and built with a stellar circle of collaborators including Miguel Atwood-Ferguson, Telemakus, and Salami Rose Joe Louis.&nbsp;",
+      "publishedAt": "2026-12-16T08:00:00.000Z",
+      "sourceUrl": "https://play.cdnstream1.com/s/kcrw/today-s-top-tune/bobbyy-you-ve-got-the-ma-b25650",
+      "audioUrl": "./tracks/2026-12-16-ebe1c6459f5e.mp3",
+      "rssAudioUrl": "https://dts.podtrac.com/redirect.mp3/pds.cdnstream1.com/p/kcrw/today-s-top-tune/bobbyy-you-ve-got-the-ma-b25650/audio.mp3",
+      "audioSourceVersion": "direct-cdn-v1",
+      "trackNumber": 148,
+      "archivedFromUrl": "https://pds.cdnstream1.com/p/kcrw/today-s-top-tune/bobbyy-you-ve-got-the-ma-b25650/audio.mp3?aw_0_1st.playerid=Podcaster&playLive=0",
+      "trimStartSeconds": 0
+    },
     {
       "id": "cfef3442fd7c",
       "title": "Born Again",
