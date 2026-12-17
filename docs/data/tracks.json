@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-16T22:17:03.395Z",
+  "updatedAt": "2026-12-17T19:03:51.513Z",
   "source": "https://www.kcrw.com/shows/todays-top-tune/latest",
   "archiveAudio": true,
   "tracks": [
+    {
+      "id": "20e1875afc8c",
+      "title": "Ocotillo",
+      "artist": "Ghost Funk Orchestra",
+      "summary": "Ghost Funk Orchestra, led by Seth Applebaum, pairs sun-baked funk with Julia Zivic&rsquo;s soulful vocals on &ldquo;Ocotillo.&rdquo; Inspired by a grueling Southwest tour and the respite he found in New Mexico, the song turns a resilient desert plant into an emblem of reflection and connection, from the band&rsquo;s intimate, groove-focused album, Yours in the Ranks of Death.&nbsp;",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "sourceUrl": "https://play.cdnstream1.com/s/kcrw/today-s-top-tune/ghost-funk-orchestra-oco-ddd1f7",
+      "audioUrl": "./tracks/2026-12-17-20e1875afc8c.mp3",
+      "rssAudioUrl": "https://dts.podtrac.com/redirect.mp3/pds.cdnstream1.com/p/kcrw/today-s-top-tune/ghost-funk-orchestra-oco-ddd1f7/audio.mp3",
+      "audioSourceVersion": "direct-cdn-v1",
+      "trackNumber": 149,
+      "archivedFromUrl": "https://pds.cdnstream1.com/p/kcrw/today-s-top-tune/ghost-funk-orchestra-oco-ddd1f7/audio.mp3?aw_0_1st.playerid=Podcaster&playLive=0",
+      "trimStartSeconds": 0
+    },
     {
       "id": "ebe1c6459f5e",
       "title": "You've Got the Magic",
