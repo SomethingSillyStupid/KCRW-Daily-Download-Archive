@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-17T22:51:19.467Z",
+  "updatedAt": "2026-12-18T18:59:06.375Z",
   "source": "https://www.kcrw.com/shows/todays-top-tune/latest",
   "archiveAudio": true,
   "tracks": [
+    {
+      "id": "74dc308d3eb3",
+      "title": "s Midnight ‘Feelin You (feat. Sofia D'Angelo)",
+      "artist": "Cosmo",
+      "summary": "Just in time for the holidays, the Australian electronic duo Cosmo&rsquo;s Midnight releases the absolutely blissful &ldquo;Feelin You,&rdquo; featuring Sofia D&rsquo;Angelo of the New York band Michelle. Together, they've turned a rediscovered &rsquo;90s sample gem into a fresh, irresistible groove that celebrates the exhilaration and heady rush of a new crush.&nbsp;",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "sourceUrl": "https://play.cdnstream1.com/s/kcrw/today-s-top-tune/cosmo-s-midnight-feelin-07f4c1",
+      "audioUrl": "./tracks/2026-12-18-74dc308d3eb3.mp3",
+      "rssAudioUrl": "https://dts.podtrac.com/redirect.mp3/pds.cdnstream1.com/p/kcrw/today-s-top-tune/cosmo-s-midnight-feelin-07f4c1/audio.mp3",
+      "audioSourceVersion": "direct-cdn-v1",
+      "trackNumber": 150,
+      "archivedFromUrl": "https://pds.cdnstream1.com/p/kcrw/today-s-top-tune/cosmo-s-midnight-feelin-07f4c1/audio.mp3?aw_0_1st.playerid=Podcaster&playLive=0",
+      "trimStartSeconds": 0
+    },
     {
       "id": "20e1875afc8c",
       "title": "Ocotillo",
