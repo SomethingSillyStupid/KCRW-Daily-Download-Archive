@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-18T22:52:36.234Z",
+  "updatedAt": "2026-12-21T22:06:59.066Z",
   "source": "https://www.kcrw.com/shows/todays-top-tune/latest",
   "archiveAudio": true,
   "tracks": [
+    {
+      "id": "31b82e873465",
+      "title": "Laurel Canyon Blvd (featuring Indigo Girls)",
+      "artist": "Raye Zaragoza",
+      "summary": "LA-based artist Raye Zaragoza features Indigo Girls' signature harmonies on a loving tribute to the legendary 70s California folk scene and Laurel Canyon Boulevard. Raye has a show coming up on February 18th at The Troubadour, a spot namechecked in the song, along with other iconic spots, including Lookout Mountain, Willow Glen and the Canyon Country Store.&nbsp;",
+      "publishedAt": "2026-12-21T08:00:00.000Z",
+      "sourceUrl": "https://play.cdnstream1.com/s/kcrw/today-s-top-tune/raye-zaragoza-laurel-can-dd1328",
+      "audioUrl": "./tracks/2026-12-21-31b82e873465.mp3",
+      "rssAudioUrl": "https://dts.podtrac.com/redirect.mp3/pds.cdnstream1.com/p/kcrw/today-s-top-tune/raye-zaragoza-laurel-can-dd1328/audio.mp3",
+      "audioSourceVersion": "direct-cdn-v1",
+      "trackNumber": 151,
+      "archivedFromUrl": "https://pds.cdnstream1.com/p/kcrw/today-s-top-tune/raye-zaragoza-laurel-can-dd1328/audio.mp3?aw_0_1st.playerid=Podcaster&playLive=0",
+      "trimStartSeconds": 0
+    },
     {
       "id": "74dc308d3eb3",
       "title": "s Midnight ‘Feelin You (feat. Sofia D'Angelo)",
