@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-22T20:28:03.530Z",
+  "updatedAt": "2026-12-23T20:01:17.801Z",
   "source": "https://www.kcrw.com/shows/todays-top-tune/latest",
   "archiveAudio": true,
   "tracks": [
+    {
+      "id": "6210dff07f4c",
+      "title": "We Three Kings",
+      "artist": "Ezra Collective",
+      "summary": "Every year the UK's Ezra Collective reworks a holiday classic or two. This time around they've delivered a four-track EP built around their lively take on a 19th-century classic - &ldquo;We Three Kings of Orient Are&rdquo;. Written by John Henry Hopkins Jr. in 1857, it's the first Christmas carol written in the US that went on to become a holiday staple.&nbsp;",
+      "publishedAt": "2026-12-23T08:00:00.000Z",
+      "sourceUrl": "https://play.cdnstream1.com/s/kcrw/today-s-top-tune/ezra-collective-we-three-daf2b0",
+      "audioUrl": "./tracks/2026-12-23-6210dff07f4c.mp3",
+      "rssAudioUrl": "https://dts.podtrac.com/redirect.mp3/pds.cdnstream1.com/p/kcrw/today-s-top-tune/ezra-collective-we-three-daf2b0/audio.mp3",
+      "audioSourceVersion": "direct-cdn-v1",
+      "trackNumber": 153,
+      "archivedFromUrl": "https://pds.cdnstream1.com/p/kcrw/today-s-top-tune/ezra-collective-we-three-daf2b0/audio.mp3?aw_0_1st.playerid=Podcaster&playLive=0",
+      "trimStartSeconds": 0
+    },
     {
       "id": "50be6433cfb9",
       "title": "Little Dove",
