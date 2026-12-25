@@ -1,8 +1,22 @@
 {
-  "updatedAt": "2026-12-25T00:19:13.077Z",
+  "updatedAt": "2026-12-25T19:54:22.181Z",
   "source": "https://www.kcrw.com/shows/todays-top-tune/latest",
   "archiveAudio": true,
   "tracks": [
+    {
+      "id": "05f6f40f9b3c",
+      "title": "Winter Splits a Man",
+      "artist": "Ryan Stone",
+      "summary": "Today we're spotlighting Kansas native Ryan Stone's debut album Shannon. Across the ten tracks, Stone crafts a quietly immersive portrait of memory, vulnerability and reflection. &ldquo;Winter Splits a Man&rdquo; stands out as a particularly affecting centerpiece, its curious title suggesting the emotional fractures brought on by isolation and the passing seasons.&nbsp;",
+      "publishedAt": "2026-12-25T08:00:00.000Z",
+      "sourceUrl": "https://play.cdnstream1.com/s/kcrw/today-s-top-tune/ryan-stone-winter-splits-137661",
+      "audioUrl": "./tracks/2026-12-25-05f6f40f9b3c.mp3",
+      "rssAudioUrl": "https://dts.podtrac.com/redirect.mp3/pds.cdnstream1.com/p/kcrw/today-s-top-tune/ryan-stone-winter-splits-137661/audio.mp3",
+      "audioSourceVersion": "direct-cdn-v1",
+      "trackNumber": 155,
+      "archivedFromUrl": "https://pds.cdnstream1.com/p/kcrw/today-s-top-tune/ryan-stone-winter-splits-137661/audio.mp3?aw_0_1st.playerid=Podcaster&playLive=0",
+      "trimStartSeconds": 0
+    },
     {
       "id": "540b4b0cd858",
       "title": "Last Christmas",
